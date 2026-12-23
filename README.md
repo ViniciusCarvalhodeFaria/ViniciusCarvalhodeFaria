@@ -1,15 +1,15 @@
-### Olá! &nbsp;/&nbsp; Hi there!
+### Olá, eu sou o Vinicius 👋
 
-**🇧🇷 PT-BR** — Estudante de Engenharia da Computação, co-fundador e responsável pelo banco de dados da **[Efficience Co](https://github.com/EfficienceCo/EfficienceCo)**, startup que desenvolve automações sob medida para escritórios de contabilidade e back-office. Foco atual em modelagem de dados, PostgreSQL, Supabase e desenvolvimento backend.
-
-**🇬🇧 EN** — Computer Engineering student, co-founder and database lead at **[Efficience Co](https://github.com/EfficienceCo/EfficienceCo)**, a startup building custom automation software for accounting and back-office firms. Currently focused on data modeling, PostgreSQL, Supabase, and backend development.
+Sou estudante de Ciência da Computação e graduado no Bacharelado Interdisciplinar em Ciência e Tecnologia. Nos meus projetos, contribuo com o gerenciamento de banco de dados em SQL, a construção de backends com FastAPI e Express e o desenvolvimento de frontend, incluindo React Native.
 
 ---
 
-### 🚀 What I'm working on
+### 🚀 Projetos
 
-**[Efficience Co](https://github.com/EfficienceCo/EfficienceCo)** — Custom automation software for accounting firms. Hybrid architecture: cloud backend + a local agent on the client machine, with license validation and Stripe billing.
-I own the **database layer** (PostgreSQL + Supabase: schema, migrations, RLS).
+- **[Teto Justo](https://github.com/Thiago-Heleno/teto_justo_app)**: app em equipe para dividir as tarefas de uma moradia de forma justa. React Native, FastAPI e PostgreSQL.
+- **[Efficience Co](https://github.com/EfficienceCo/EfficienceCo)**: automações para escritórios de contabilidade. Express, React e PostgreSQL.
+- **[Truco dos Amigos](https://github.com/TrucoDosAmigos/TrucoDosAmigos)**: Truco Paulista contra bot, em desenvolvimento. TypeScript e Express.
+- **[Compilador](https://github.com/ViniciusCarvalhodeFaria/Trabalho_final_compiladores)**: trabalho final da disciplina de Compiladores, em C.
 
 ### 🛠️ Stack
 
@@ -17,6 +17,10 @@ I own the **database layer** (PostgreSQL + Supabase: schema, migrations, RLS).
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ### 📫 Contact
